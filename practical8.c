@@ -1,34 +1,22 @@
 #include <stdio.h>
+int main()
+{
+    int a, b, c, max;
+    int x = 7, y = 2;
+    float f = 5.75;
+    char ch = 'A';
 
-#define MAX_LIMIT 100
+    printf("Enter three numbers: ");
+    scanf("%d %d %d", &a, &b, &c);
+    max = (a > b && a > c) ? a : (b > c) ? b : c;
+    printf("Maximum number = %d\n", max);
 
-int globalVar = 500;
+    printf("\nType Casting\n");
+    printf("x / y = %d\n", x / y);
+    printf("(float)x / y = %.2f\n", (float)x / y);
+    printf("(int)f = %d\n", (int)f);
+    printf("(int)ch = %d\n", (int)ch);
+    printf("(char)66 = %c\n", (char)66);
 
-int main() {
-    int age = 25;
-    float pi_approx = 3.14;
-    char grade = 'A';
-    
-    const float DAYS_IN_YEAR = 365.25;
-
-    int student_score = 92;
-    int studentScore = 95;
-
-    printf("--- Variable & Constant Values ---\n");
-    printf("Integer: %d\n", age);
-    printf("Float: %.2f\n", pi_approx);
-    printf("Character : %c\n", grade);
-    printf("Constant : %.2f\n", DAYS_IN_YEAR);
-    printf("Constant : %d\n", MAX_LIMIT);
-    
-    printf("\n--- Naming Conventions ---\n");
-    printf("student_score: %d\n", student_score);
-    printf("studentScore: %d\n", studentScore);
-
-    printf("\n--- Scope Demonstration ---\n");
-    printf("Inside main() - globalVar: %d\n", globalVar);
-    
-    
     return 0;
 }
-
